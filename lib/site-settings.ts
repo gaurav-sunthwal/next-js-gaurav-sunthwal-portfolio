@@ -27,6 +27,8 @@ export const SITE_SETTING_DEFAULTS = {
   footer_note: "If you made it this far, say hi. I reply to every message.",
   about_long: "",
   show_verified: "true",
+  availability: "Available for freelance projects & a Jan–Jun 2027 internship",
+  hire_url: "mailto:gauravsunthwalwork@gmail.com?subject=Project%20enquiry",
   gallery_title: "Touching grass",
   gallery_subtitle: "Proof that I do more than just stare at my screen.",
   gallery:

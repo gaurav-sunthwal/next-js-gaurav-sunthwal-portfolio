@@ -24,6 +24,8 @@ const SECTIONS: { title: string; icon: string; description: string; fields: Fiel
       { key: "name", label: "Name" },
       { key: "tagline", label: "Tagline", hint: "Short line under your name, e.g. “22y/o full-stack engineer”." },
       { key: "show_verified", label: "Verified badge next to name", hint: "Type true to show the blue check, false to hide it." },
+      { key: "availability", label: "Availability badge", hint: "Green-dot pill under your bio, e.g. “Available for freelance projects”. Leave empty to hide it." },
+      { key: "hire_url", label: "“Hire me” button link", hint: "mailto: or booking link. Leave empty to hide the button." },
       {
         key: "bio",
         label: "Short bio",

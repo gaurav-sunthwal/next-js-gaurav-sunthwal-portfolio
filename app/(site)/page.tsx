@@ -74,6 +74,17 @@ export default async function HomePage() {
             <RichText text={settings.bio} projects={projectMap} />
           </p>
         </Reveal>
+        {settings.availability && (
+          <Reveal delay={230}>
+            <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-[11px] font-medium text-emerald-700 dark:text-emerald-400 sm:text-xs">
+              <span className="relative flex size-2">
+                <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-500 opacity-60" />
+                <span className="relative inline-flex size-2 rounded-full bg-emerald-500" />
+              </span>
+              {settings.availability}
+            </span>
+          </Reveal>
+        )}
         <div className="flex flex-col gap-y-4 sm:flex-row sm:items-end sm:justify-between sm:gap-x-6">
           <Reveal delay={260}>
             <ul className="flex flex-col gap-y-1.5 font-mono text-[12px] text-muted-foreground md:text-[13px]">
@@ -149,7 +160,17 @@ export default async function HomePage() {
               )}
             </ul>
           </Reveal>
-          <Reveal delay={320} className="shrink-0">
+          <Reveal delay={320} className="flex shrink-0 items-center gap-2">
+            {settings.hire_url && (
+              <a
+                href={settings.hire_url}
+                data-sfx="tap"
+                className="inline-flex h-8 items-center gap-1.5 rounded-lg bg-foreground px-3 text-xs font-medium text-background transition-opacity hover:opacity-90"
+              >
+                Hire me
+                <Mail className="size-3.5" />
+              </a>
+            )}
             <Link
               href="/about"
               data-sfx="tap"
