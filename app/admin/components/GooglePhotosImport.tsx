@@ -323,7 +323,7 @@ export function GooglePhotosImport({ onImported }: { onImported: () => Promise<v
               In <em>Credentials → Create credentials → OAuth client ID</em>: type <em>Web application</em>, and add this
               under <em>Authorized redirect URIs</em>:
               <code className="mt-1 block break-all rounded bg-muted px-2 py-1 font-mono text-[11px] text-foreground">{status.redirectUri}</code>
-              (add your live site&apos;s version too, e.g. <code>https://gauravsunthwal.vercel.app/api/google-photos/callback</code>).
+              (add your live site&apos;s version too, e.g. <code>https://www.gauravsunthwal.dev/api/google-photos/callback</code>).
             </li>
             <li>
               Put the Client ID and secret in <code>.env.local</code> (and in Vercel) as <code>GOOGLE_CLIENT_ID</code> and{" "}
