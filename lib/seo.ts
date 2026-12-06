@@ -1,7 +1,7 @@
 // Shared SEO facts used by metadata, structured data, sitemap, robots and llms.txt.
 // If you move to a custom domain, set NEXT_PUBLIC_SITE_URL and everything follows.
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://gauravsunthwal.vercel.app").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.gauravsunthwal.dev").replace(/\/$/, "");
 
 export const PERSON_NAME = "Gaurav Sunthwal";
 
